@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained and has been archived. It is kept read-only for reference.
+
 
 Use AWS Lambda to expire EBS snapshot with flexible retention rules.
 
